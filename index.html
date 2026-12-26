@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Surya National Computer | Admissions</title>
+<meta name="description" content="Surya National Computer — computer education, practical training and online admission.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">SN</span><span>SURYA NATIONAL COMPUTER<small>LEARN • CREATE • SUCCEED</small></span></a>
+<nav><a href="#courses">Courses</a><a href="#about">About</a><a href="#admission">Admission</a><a href="student.html">Student Login</a><a class="btn small" href="admin.html">Admin</a></nav></header>
+<section class="hero"><div class="hero-inner"><span class="eyebrow">COMPUTER EDUCATION & PRACTICAL TRAINING</span><h1>Build your digital future <em>with us.</em></h1><p>Learn useful computer skills with guided, practical training at Surya National Computer.</p><div class="actions"><a class="btn" href="#courses">Explore Courses</a><a class="btn ghost" href="#admission">Apply for Admission</a></div><div class="hero-points"><span>✓ Practical learning</span><span>✓ Student support</span><span>✓ Online application</span></div></div><div class="hero-art"><div class="mock-window"><div class="mock-top">● ● ●</div><div class="mock-body"><div class="tiny-label">STUDENT LEARNING</div><h3>Your learning journey starts here.</h3><div class="mock-grid"><div><b>01</b><small>Choose course</small></div><div><b>02</b><small>Apply online</small></div><div><b>03</b><small>Application review</small></div><div><b>04</b><small>Student login</small></div></div><div class="progress"><i></i></div></div></div></div></section>
+<section class="section" id="courses"><div class="section-title"><span class="kicker">OUR COURSES</span><h2>Choose a course that fits your goals</h2><p>Course duration and fees are maintained by the institute. Contact us to confirm current details.</p></div><div id="courseList" class="course-grid"><div class="course-card"><div class="course-icon">⌨️</div><h3>Computer Fundamentals</h3><p>Computer basics and digital skills.</p></div><div class="course-card"><div class="course-icon">📊</div><h3>Office Applications</h3><p>Documents, spreadsheets and presentations.</p></div><div class="course-card"><div class="course-icon">🧾</div><h3>Tally & Accounting</h3><p>Accounting and business software basics.</p></div></div></section>
+<section class="section tinted" id="about"><div class="section-title"><span class="kicker">ABOUT US</span><h2>Skills for a digital world</h2><p>Surya National Computer aims to make computer education approachable through practical learning and student-focused guidance.</p></div><div class="benefit-grid"><article><b>💻 Practical training</b><p>Build confidence through hands-on practice.</p></article><article><b>🧑‍🏫 Guided learning</b><p>Get support as you progress through your course.</p></article><article><b>📋 Online admission</b><p>Submit an application and track its review status.</p></article></div></section>
+<section class="section" id="admission"><div class="section-title"><span class="kicker">ONLINE ADMISSION</span><h2>Start your application</h2><p>Submit your details. The institute will review your application and contact you about the next steps.</p></div>
+<form id="applicationForm" class="form-card"><div class="form-grid">
+<label>Student full name *<input name="full_name" required maxlength="100" autocomplete="name"></label>
+<label>Parent / Guardian name<input name="guardian_name" maxlength="100"></label>
+<label>Mobile number *<input name="phone" required inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number"></label>
+<label>Email address *<input name="email" type="email" required maxlength="160" autocomplete="email"></label>
+<label>Date of birth<input name="date_of_birth" type="date"></label>
+<label>Course *<select name="course_id" id="courseSelect" required><option value="">Loading courses…</option></select></label>
+<label class="span-2">Address<textarea name="address" rows="3" maxlength="500"></textarea></label>
+<label class="consent span-2"><input type="checkbox" required> I confirm these details are accurate and agree that the institute may contact me about this application.</label>
+</div><button class="btn" type="submit">Submit application</button><p id="formMessage" class="message" role="status"></p><small class="muted">Do not enter Aadhaar numbers, passwords, or payment card details in this form.</small></form></section>
+<footer><div><b>SURYA NATIONAL COMPUTER</b><p>Uttar Mahammadpur, Nandakumar, Purba Medinipur, West Bengal, India.</p><p>Contact: 8900203588</p></div><div class="footer-links"><a href="#courses">Courses</a><a href="#admission">Admission</a><a href="student.html">Student Login</a><a href="admin.html">Admin Login</a></div><small>© <span id="year"></span> Surya National Computer. All rights reserved.</small></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="public.js"></script>
+</body></html>
